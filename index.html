@@ -174,9 +174,9 @@
       style="position: absolute; width: 0; height: 0; overflow: hidden"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <symbol id="paypal-brand-icon" viewBox="0 0 384 512">
+      <symbol id="creem-brand-icon" viewBox="0 0 121 121">
         <path
-          d="M111.4 295.9c-3.5 19.2-17.4 108.7-21.5 134-.3 1.8-1 2.5-3 2.5H12.3c-7.6 0-13.1-6.6-12.1-13.9L58.8 46.6c1.5-9.6 10.1-16.9 20-16.9 152.3 0 165.1-3.7 204 11.4 60.1 23.3 65.6 79.5 44 140.3-21.5 62.6-72.5 89.5-140.1 90.3-43.4 .7-69.5-7-75.3 24.2zM357.1 152c-1.8-1.3-2.5-1.8-3 1.3-2 11.4-5.1 22.5-8.8 33.6-39.9 113.8-150.5 103.9-204.5 103.9-6.1 0-10.1 3.3-10.9 9.4-22.6 140.4-27.1 169.7-27.1 169.7-1 7.1 3.5 12.9 10.6 12.9h63.5c8.6 0 15.7-6.3 17.4-14.9 .7-5.4-1.1 6.1 14.4-91.3 4.6-22 14.3-19.7 29.3-19.7 71 0 126.4-28.8 142.9-112.3 6.5-34.8 4.6-71.4-23.8-92.6z"
+          d="M22.1102 11C24.1187 11.0001 25.9669 12.0982 26.9281 13.8619L51.2059 58.4106C52.5699 60.9134 55.7048 61.8368 58.2077 60.473C60.7108 59.109 61.6342 55.9742 60.2701 53.4712L41.5466 19.113C39.554 15.4566 42.2004 11 46.3645 11H103.806C107.885 11 110.539 15.2933 108.715 18.9416L65.0579 106.254C63.0356 110.298 57.2654 110.298 55.2431 106.254L11.5863 18.9416C9.76212 15.2933 12.4156 11 16.4946 11H22.1102Z"
         />
       </symbol>
       <symbol id="kofi-brand-icon" viewBox="0 0 64 64">
@@ -236,25 +236,25 @@
         </div>
 
         <a
-          href="https://paypal.me/ethanstlee"
+          href="https://www.creem.io/payment/prod_6IWh25EZDd6sqrYs7ZwnSG"
           target="_blank"
           class="payment-option donation-link"
         >
           <h3>
-            <svg class="brand-icon title-icon" viewBox="0 0 384 512" aria-hidden="true">
-              <use href="#paypal-brand-icon"></use>
+            <svg class="brand-icon title-icon" viewBox="0 0 121 121" aria-hidden="true">
+              <use href="#creem-brand-icon"></use>
             </svg>
-            <span id="paypalTitleText">PayPal</span>
+            <span id="creemTitleText">Creem</span>
           </h3>
           <svg
             class="brand-icon large-brand-icon"
             role="img"
-            aria-label="PayPal logo"
-            viewBox="0 0 384 512"
+            aria-label="Creem logo"
+            viewBox="0 0 121 121"
           >
-            <use href="#paypal-brand-icon"></use>
+            <use href="#creem-brand-icon"></use>
           </svg>
-          <p id="paypalDesc">Donate via PayPal</p>
+          <p id="creemDesc">Donate via Creem</p>
         </a>
 
         <a
@@ -316,8 +316,8 @@
           pageTitle: "Support Ethan's Open Source Projects",
           mainTitle:
             "Appreciated. Every bit helps turn late-night ideas into reality.",
-          paypalTitle: "PayPal",
-          paypalDesc: "Donate via PayPal",
+          creemTitle: "Creem",
+          creemDesc: "Donate via Creem",
           kofiTitle: "Ko-fi",
           kofiDesc: "Donate via Ko-fi",
           alipayTitle: "Alipay",
@@ -328,8 +328,8 @@
         zh: {
           pageTitle: "支持 Ethan 的开源项目",
           mainTitle: "感谢。每一分助力，皆能让深夜的灵感照进现实。",
-          paypalTitle: "PayPal",
-          paypalDesc: "点击使用 PayPal 打赏",
+          creemTitle: "Creem",
+          creemDesc: "点击使用 Creem 打赏",
           kofiTitle: "Ko-fi",
           kofiDesc: "点击使用 Ko-fi 打赏",
           alipayTitle: "支付宝",
@@ -353,10 +353,10 @@
           langData[lang].pageTitle;
         document.getElementById("mainTitle").textContent =
           langData[lang].mainTitle;
-        document.getElementById("paypalTitleText").textContent =
-          langData[lang].paypalTitle;
-        document.getElementById("paypalDesc").textContent =
-          langData[lang].paypalDesc;
+        document.getElementById("creemTitleText").textContent =
+          langData[lang].creemTitle;
+        document.getElementById("creemDesc").textContent =
+          langData[lang].creemDesc;
         document.getElementById("kofiTitleText").textContent =
           langData[lang].kofiTitle;
         document.getElementById("kofiDesc").textContent =
