@@ -24,7 +24,7 @@
       }
       .container {
         width: calc(100% - 20px);
-        max-width: 1100px;
+        max-width: 900px;
         box-sizing: border-box;
         margin: 10px auto;
         background-color: #ffffff;
@@ -75,7 +75,7 @@
       }
       .payment-options-wrapper {
         display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 20px;
         margin-top: 30px;
       }
@@ -142,9 +142,9 @@
         margin: 0;
       }
       /* Responsive adjustments */
-      @media (max-width: 1000px) {
+      @media (max-width: 768px) {
         .payment-options-wrapper {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
+          grid-template-columns: 1fr;
         }
         .header {
           position: static; /* Remove absolute positioning on smaller screens */
@@ -177,11 +177,6 @@
       <symbol id="creem-brand-icon" viewBox="0 0 121 121">
         <path
           d="M22.1102 11C24.1187 11.0001 25.9669 12.0982 26.9281 13.8619L51.2059 58.4106C52.5699 60.9134 55.7048 61.8368 58.2077 60.473C60.7108 59.109 61.6342 55.9742 60.2701 53.4712L41.5466 19.113C39.554 15.4566 42.2004 11 46.3645 11H103.806C107.885 11 110.539 15.2933 108.715 18.9416L65.0579 106.254C63.0356 110.298 57.2654 110.298 55.2431 106.254L11.5863 18.9416C9.76212 15.2933 12.4156 11 16.4946 11H22.1102Z"
-        />
-      </symbol>
-      <symbol id="kofi-brand-icon" viewBox="0 0 64 64">
-        <path
-          d="M8 13h38a5 5 0 0 1 5 5v3h2a11 11 0 0 1 0 22h-4.7A18 18 0 0 1 32 53H25A18 18 0 0 1 7 35V14a1 1 0 0 1 1-1zm43 14v8c0 .7 0 1.3-.1 2H53a5 5 0 0 0 0-10h-2zM29 40l9.6-9.4a6.1 6.1 0 0 0-8.6-8.7l-1 1-1-1a6.1 6.1 0 0 0-8.6 8.7L29 40z"
         />
       </symbol>
       <symbol id="alipay-brand-icon" viewBox="0 0 448 512">
@@ -257,28 +252,6 @@
           <p id="creemDesc">Donate via Creem</p>
         </a>
 
-        <a
-          href="https://ko-fi.com/ethanlee88112"
-          target="_blank"
-          class="payment-option donation-link"
-        >
-          <h3>
-            <svg class="brand-icon title-icon" viewBox="0 0 64 64" aria-hidden="true">
-              <use href="#kofi-brand-icon"></use>
-            </svg>
-            <span id="kofiTitleText">Ko-fi</span>
-          </h3>
-          <svg
-            class="brand-icon large-brand-icon"
-            role="img"
-            aria-label="Ko-fi logo"
-            viewBox="0 0 64 64"
-          >
-            <use href="#kofi-brand-icon"></use>
-          </svg>
-          <p id="kofiDesc">Donate via Ko-fi</p>
-        </a>
-
         <div class="payment-option" id="wechatPayOption">
           <h3>
             <svg class="brand-icon title-icon" viewBox="0 0 576 512" aria-hidden="true">
@@ -318,8 +291,6 @@
             "Appreciated. Every bit helps turn late-night ideas into reality.",
           creemTitle: "Creem",
           creemDesc: "Donate via Creem",
-          kofiTitle: "Ko-fi",
-          kofiDesc: "Donate via Ko-fi",
           alipayTitle: "Alipay",
           alipayDesc: "Scan with Alipay App",
           wechatPayTitle: "WeChat Pay",
@@ -330,8 +301,6 @@
           mainTitle: "感谢。每一分助力，皆能让深夜的灵感照进现实。",
           creemTitle: "Creem",
           creemDesc: "点击使用 Creem 打赏",
-          kofiTitle: "Ko-fi",
-          kofiDesc: "点击使用 Ko-fi 打赏",
           alipayTitle: "支付宝",
           alipayDesc: "使用支付宝 App 扫描",
           wechatPayTitle: "微信支付",
@@ -357,10 +326,6 @@
           langData[lang].creemTitle;
         document.getElementById("creemDesc").textContent =
           langData[lang].creemDesc;
-        document.getElementById("kofiTitleText").textContent =
-          langData[lang].kofiTitle;
-        document.getElementById("kofiDesc").textContent =
-          langData[lang].kofiDesc;
         document.getElementById("alipayTitleText").textContent =
           langData[lang].alipayTitle;
         document.getElementById("alipayDesc").textContent =
